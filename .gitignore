@@ -1,0 +1,9 @@
+.DS_Store
+node_modules
+.aider*
+.env
+dist
+Aider.novaextension/Scripts/*
+log.md
+.nova/Configuration.json
+__pycache__

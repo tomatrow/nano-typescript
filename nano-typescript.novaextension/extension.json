@@ -1,0 +1,22 @@
+{
+	"identifier": "com.tomatrow.nano-typescript",
+	"name": "Nano Typescript",
+	"organization": "AJ Caldwell",
+	"description": "",
+	"version": "0.1",
+	"categories": ["languages", "issues"],
+	"main": "main.js",
+	"entitlements": {
+		"process": true,
+		"requests": true,
+		"filesystem": "readwrite"
+	},
+
+	"activationEvents": [
+		"onLanguage:javascript",
+		"onLanguage:typescript",
+		"onLanguage:jsx",
+		"onLanguage:tsx",
+		"onWorkspaceContains:tsconfig.json"
+	]
+}
