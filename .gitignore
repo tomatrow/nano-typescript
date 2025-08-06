@@ -3,7 +3,7 @@ node_modules
 .aider*
 .env
 dist
-Aider.novaextension/Scripts/*
+nano-typescript.novaextension/Scripts/*
 log.md
 .nova/Configuration.json
 __pycache__

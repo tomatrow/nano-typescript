@@ -1,8 +1,10 @@
 {
 	"identifier": "com.tomatrow.nano-typescript",
-	"name": "Nano Typescript",
+	"name": "nTypescript",
 	"organization": "AJ Caldwell",
-	"description": "",
+	"description": "Barely abstracted typescript",
+	"repository": "https://github.com/tomatrow/nano-typescript",
+	"bugs": "https://github.com/tomatrow/nano-typescript/issues",
 	"version": "0.1",
 	"categories": ["languages", "issues"],
 	"main": "main.js",
@@ -11,12 +13,19 @@
 		"requests": true,
 		"filesystem": "readwrite"
 	},
-
 	"activationEvents": [
 		"onLanguage:javascript",
 		"onLanguage:typescript",
 		"onLanguage:jsx",
 		"onLanguage:tsx",
 		"onWorkspaceContains:tsconfig.json"
+	],
+	"config": [
+		{
+			"key": "com.ajcaldwell.nano-typescript.preferences",
+			"title": "Preferences",
+			"description": "Langauge server preferences. See https://github.com/typescript-language-server/typescript-language-server/blob/master/docs/configuration.md#preferences-options",
+			"type": "text"
+		}
 	]
 }
